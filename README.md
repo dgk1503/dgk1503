@@ -42,7 +42,7 @@
 
 **Deployment & Tools**
 <br>
-<img src="https://skillicons.dev/icons?i=vercel,netlify,git,github,vscode,premiere,aftereffects" />
+<img src="https://skillicons.dev/icons?i=vercel,netlify,git,github,vscode" />
 
 </div>
 
