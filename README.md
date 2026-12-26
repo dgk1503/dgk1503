@@ -1,7 +1,7 @@
 <div align="center">
 
-# Hi, I'm dgk 👋
-### Web Developer
+# Hi, I'm dgk
+### Full Stack Dev
 
 <br>
 
